@@ -1,0 +1,4 @@
+{"edge": "159.0.0.0", "tm": "5.5.1_0", "date": "2026-12-13T21:42:40+0800"}
+{"B": "load", "path": "settings", "ms": 1, "pending": false, "badges": ["Private"], "meta": ["false"], "open": false, "gm": "function"}
+{"C": "settings-fixture", "badges": ["Private"], "meta": ["false"], "open": false, "consent": false, "elapsed": 10534, "outboundCount": 0, "blockedCount": 2, "lastOutboundAt": null, "sentinel": 0}
+{"afterReject": 0}

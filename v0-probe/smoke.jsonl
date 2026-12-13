@@ -1,0 +1,6 @@
+{"source":"prior Invoke-WebRequest","input":"en single","endpoint":"translate.googleapis.com/translate_a/single","status":429,"ms":2421}
+{"source":"prior Invoke-WebRequest + curl","input":"en single","endpoint":"api.mymemory.translated.net/get","status":429,"ms":2848,"retryAfterSeconds":86400,"reason":"daily quota"}
+{"source":"prior Invoke-WebRequest","input":"en single","endpoint":"lingva.ml/api/v1","status":403,"ms":1077}
+{"source":"prior probe_endpoints.py smoke","input":"en single","endpoint":"translate.googleapis.com/translate_a/single","status":429,"ms":2055.5}
+{"source":"prior probe_endpoints.py smoke","input":"en single","endpoint":"lingva.ml/api/v1","status":403,"ms":1783.4}
+{"source":"prior probe_endpoints.py smoke","endpoint":"edge.microsoft.com/translate/auth","status":404,"ms":2067}
