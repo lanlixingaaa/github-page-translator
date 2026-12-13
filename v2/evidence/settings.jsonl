@@ -1,0 +1,2 @@
+{"edge": "159.0.0.0", "tm": "5.5.1_0", "kind": "settings", "date": "2026-12-13T22:47:37+0800"}
+{"test": "settings", "outboundCount": 0, "blockedCount": 0, "lastOutboundAt": null, "state": "private-guarded", "pending": false, "writes": 0, "hits": 0, "lastStatus": null, "kept": 0, "limit": 2, "cooldownUntil": 0, "login": true}

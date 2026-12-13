@@ -1,0 +1,4 @@
+{"edge": "159.0.0.0", "tm": "5.5.1_0", "kind": "cool", "date": "2026-12-13T22:26:31+0800"}
+{"test": "trip", "outboundCount": 1, "blockedCount": 0, "lastOutboundAt": 1797171991609, "state": "error-degraded", "pending": false, "writes": 1, "hits": 0, "lastStatus": 429, "kept": 1, "limit": 1, "cooldownUntil": 1797172051610, "calls": 1}
+{"test": "beforeEnd", "outboundCount": 1, "blockedCount": 0, "lastOutboundAt": 1797171991609, "state": "error-degraded", "pending": false, "writes": 1, "hits": 0, "lastStatus": 429, "kept": 1, "limit": 1, "cooldownUntil": 1797172051610, "calls": 1}
+{"test": "recovered", "outboundCount": 2, "blockedCount": 0, "lastOutboundAt": 1797172051649, "state": "translated", "pending": false, "writes": 2, "hits": 0, "lastStatus": 200, "kept": 0, "limit": 2, "cooldownUntil": 1797172051610, "calls": 2, "interval": 60040}
